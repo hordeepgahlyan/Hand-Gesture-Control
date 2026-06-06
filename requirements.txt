@@ -1,0 +1,8 @@
+# this is a requirements.txt file for user 
+# convenience to install required packages for this project
+# and it shall be updated as the project progresses and prerequisites increase
+# just execute 'pip install -r requirements.txt' for installing the packages
+
+opencv-python
+
+mediapipe
